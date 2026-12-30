@@ -73,6 +73,7 @@ Estimates for healthy adults — not medical advice.
 - [Healthline BMI Calculator](https://www.healthline.com/health/body-mass-index) - BMI with plain-language explanation of what the number does and doesn't mean.
 - [Calculator.net Fitness Calculators](https://www.calculator.net/fitness-and-health-calculator.html) - BMI, body fat, calorie, pace, and pregnancy calculators.
 - [Omni Health Calculators](https://www.omnicalculator.com/health) - Hundreds of health calculators with cited formulas.
+- [HYROX Training Plan](https://hyrox-training-plan-sepia.vercel.app/) - Free no-sign-up HYROX plan generator (4/8/12 weeks by level and training days) with a finish-time estimate from a recent 5 km time.
 
 ## Math & Unit Conversion
 
