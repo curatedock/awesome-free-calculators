@@ -28,6 +28,7 @@ Material quantities, volumes, and jobsite math.
 - [BuildingsMath](https://buildingsmath.com/) - Dozens of concrete, gravel, mulch, framing, and roofing calculators, no sign-up.
 - [ProjectQty](https://projectqty.com) - Construction material calculators with formulas shown and project guides.
 - [Calculapedia](https://calculapedia.com) - Material and cost calculators with waste allowances built in.
+- [Bidbacker Bid Deadline Calculator](https://bidbacker.com/bid-deadline-calculator?utm_source=github-curatedock&utm_medium=github&utm_campaign=bidbacker) - Counts the working days left to price a construction bid and when supplier quote requests must go out.
 
 ## Home Remodel & DIY
 
