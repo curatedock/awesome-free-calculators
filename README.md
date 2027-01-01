@@ -88,6 +88,7 @@ Everyday math, graphing, and conversions.
 - [Keepsimp Calculator Tools](https://www.keepsimp.com/calculator-tools/) - Exact arithmetic (0.1 + 0.2 = 0.3), percentages, and unit conversion with working shown.
 - [Mathway](https://www.mathway.com/) - Problem solver from basic math to calculus, free answers.
 - [Percentage Calculator](https://percentagecalculator.net/) - The classic one-purpose percent tool.
+- [MuseTool](https://musetool.online) - 1,090 free online tools including calculators and unit converters that run in the browser with no signup.
 
 ## Date & Time
 
