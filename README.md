@@ -28,6 +28,7 @@ Material quantities, volumes, and jobsite math.
 - [BuildingsMath](https://buildingsmath.com/) - Dozens of concrete, gravel, mulch, framing, and roofing calculators, no sign-up.
 - [ProjectQty](https://projectqty.com) - Construction material calculators with formulas shown and project guides.
 - [Calculapedia](https://calculapedia.com) - Material and cost calculators with waste allowances built in.
+- [SteelFlow Steel Weight Calculator](https://ultratechai.net/steelflow/embed-weight-calculator/) - Weight of steel beams, channels, angles, hollow sections and plate (European, UK, US and Australian sizes) from length and quantity, free to use or embed.
 
 ## Home Remodel & DIY
 
